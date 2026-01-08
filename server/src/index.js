@@ -9,7 +9,9 @@ app.use(express.json());
 app.get("/",(req,res) =>{
     res.send("Backend running");
 });
-
+app.get("/api/health", (req, res) => {
+    res.json({ status: "ok", message: "Backend is healthy" });
+});
 const PORT = process.env.PORT || 3001;
 
 server.listen(PORT,()=>{
