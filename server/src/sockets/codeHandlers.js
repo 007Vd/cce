@@ -57,3 +57,37 @@ function registerCodeHandlers(io, socket) {
 }
 
 module.exports = registerCodeHandlers;
+
+
+/*
+User A types "a"
+        ↓
+Frontend emits CODE_CHANGE
+        ↓
+Backend receives event
+        ↓
+Room state updated
+        ↓
+Server broadcasts CODE_UPDATE
+        ↓
+User B editor updates instantly
+ */
+
+
+/*
+User changes language to Python
+        ↓
+Frontend emits LANGUAGE_CHANGE
+        ↓
+Server updates room language
+        ↓
+Server loads Python template
+        ↓
+Server broadcasts LANGUAGE_UPDATE
+        ↓
+All editors switch to Python mode
+        ↓
+Server broadcasts CODE_UPDATE
+        ↓
+All editors show Python starter code
+ */

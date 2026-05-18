@@ -57,3 +57,25 @@ async function startServer() {
 }
 
 startServer();
+
+
+/*
+
+                FRONTEND (React + Monaco)
+                          |
+          -----------------------------------
+          |                                 |
+      HTTP APIs                       Socket.IO
+(login/register)                (real-time editor)
+          |                                 |
+          ------------ BACKEND -------------
+                         |
+                    Express App
+                         |
+                  HTTP Server
+                         |
+                   Socket.IO
+                         |
+                      MongoDB
+                      
+ */
