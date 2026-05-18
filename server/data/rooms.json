@@ -1,6 +1,0 @@
-{
-  "test-room-1": {
-    "code": "def solve():\n    # write your code here\n    pass\n\nsolve()",
-    "language": "python"
-  }
-}
